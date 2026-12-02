@@ -60,9 +60,9 @@ def _(mo):
 - **Description** `<p style="font-family: sans-serif;">Dieser Datensatz zeigt die Resultate aller Volksabstimmungen seit dem 8. März 2015 für den Kanton Basel-Stadt. Es werden verschiedene Kennzahlen nach Gemeinde differenziert.</p><p style="font-family: sans-serif;">Bitte beachten Sie, dass die offiziell gültigen Schlussresultate im <a href="https://www.kantonsblatt.ch/#!/search/publications" target="_blank">Kantonsblatt</a> (<a href="https://www.kantonsblatt.ch/#!/search/publications" target="_blank">https://www.kantonsblatt.ch/#!/search/publications</a>) des Kantons Basel-Stadt publiziert werden.</p><p style="font-family: sans-serif;">Detaillierte Resultate auf Wahllokal-Ebene findet man im Datensatz <a href="https://data.bs.ch/explore/dataset/100345//" target="_blank">"Abstimmungen Details"</a> (<a href="https://data.bs.ch/explore/dataset/100345/" target="_blank">https://data.bs.ch/explore/dataset/100345/</a>)</p><p style="font-family: sans-serif;">Eine Liste der Wahllokale findet man im Datensatz "<a href="https://data.bs.ch/explore/dataset/100098//" target="_blank">Wahllokale Kanton Basel-Stadt</a>" (<a href="https://data.bs.ch/explore/dataset/100098//" target="_blank">https://data.bs.ch/explore/dataset/100098//</a>)</p>`
 - **Contact_name** `Open Data Basel-Stadt`
 - **Issued** `2024-06-08`
-- **Modified** `2026-11-29T13:40:10+00:00`
+- **Modified** `2026-12-01T11:00:10+00:00`
 - **Rights** `NonCommercialAllowed-CommercialAllowed-ReferenceRequired`
-- **Temporal_coverage_start_date** `2020-09-26T22:00:00+00:00`
+- **Temporal_coverage_start_date** `2015-03-07T23:00:00+00:00`
 - **Temporal_coverage_end_date** `2026-11-28T23:00:00+00:00`
 - **Themes** `['Politik']`
 - **Keywords** `['Abstimmung', 'Wahlen', 'Demokratie', 'Teilhabe']`
@@ -91,7 +91,6 @@ def _(mo):
 | `abst_art` | text | Art der Vorlage; national oder kantonal |
 | `gemein_id` | int | — |
 | `gemein_name` | text | — |
-| `id` | text | Die ID besteht aus dem Datum, der ID der Vorlage und der ID der Gemeinde |
 | `result_art` | text | Zwischenresultat (brieflich Stimmende) oder Schlussresultat (alle Stimmen) |
 | `stimmber_anz` | int | Anzahl der Stimmberechtigten |
 | `stimmber_anz_m` | int | Anzahl der stimmberechtigten Männer |
