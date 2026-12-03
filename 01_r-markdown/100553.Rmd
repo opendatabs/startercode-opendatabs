@@ -1,0 +1,187 @@
+---
+title: "Open Government Data, provided by Statistisches Amt des Kantons Basel-Stadt - DCC Data Competence Center"
+date: "2026-12-03"
+output: html_document
+---
+
+## Dataset: StatRhena: Daten zum Oberrhein
+
+[Direct data shop link for dataset](https://data.bs.ch/explore/dataset/100553)
+
+Auto generated R starter code for data set 100553.
+
+## Metadata
+
+- **Dataset_identifier** `100553`
+- **Title** `StatRhena: Daten zum Oberrhein`
+- **Description** `<p>Harmonisierte statistische Daten zur trinationalen Oberrheinregion aus der Statistikplattform StatRhena. Der Datensatz enthält jährliche Zeitreihen (ab 2000) zu den Themenbereichen Bevölkerung (Bevölkerungsstruktur, Bevölkerungsbewegung) sowie Wirtschaft und Arbeit (Erwerbstätige und Erwerbspersonen, Arbeitslosigkeit, Grenzgänger/-innen, Tourismus, Volkswirtschaft). Die Werte liegen für die Raumebenen Oberrhein, Land, Region und Kanton/Kreis/Département vor.</p><p>Die Daten stammen aus den amtlichen Statistiken Deutschlands, Frankreichs und der Schweiz (u. a. Destatis, Insee, Bundesamt für Statistik BFS, Eurostat). Die regionalen statistischen Ämter haben sie für den grenzüberschreitenden Vergleich aggregiert und harmonisiert. Themenbereich, Thema, Unterthema, Indikator und Einheit sind jeweils auf Deutsch, Französisch und Englisch angegeben.</p><p>Erläuterungen zu den einzelnen Indikatoren enthalten die Metadaten-Datensätze. StatRhena wird durch das Programm Interreg Oberrhein unterstützt.</p><p>Zugehörige Datensätze:</p><ul><li>StatRhena: Metadaten kurz: <a href="https://data.bs.ch/explore/assets/100554/">https://data.bs.ch/explore/assets/100554/</a></li><li>StatRhena: Metadaten lang: <a href="https://data.bs.ch/explore/assets/100555/">https://data.bs.ch/explore/assets/100555/</a></li></ul>`
+- **Contact_name** `Open Data Basel-Stadt`
+- **Issued** `2026-11-26`
+- **Modified** `2026-12-02T15:02:28+00:00`
+- **Rights** `NonCommercialAllowed-CommercialAllowed-ReferenceRequired`
+- **Temporal_coverage_start_date** `None`
+- **Temporal_coverage_end_date** `None`
+- **Themes** `['Statistische Grundlagen', 'Bevölkerung', 'Arbeit, Erwerb', 'Volkswirtschaft', 'Kultur, Medien, Informationsgesellschaft, Sport', 'Soziale Sicherheit', 'Raum und Umwelt']`
+- **Keywords** `['StatRhena', 'Oberrhein', 'trinational', 'grenzüberschreitend', 'Deutschland', 'Frankreich', 'Schweiz', 'Baden', 'Elsass', 'Nordwestschweiz', 'Süd-/Südwestpfalz', 'Interreg Oberrhein', 'Bevölkerung', 'Bevölkerungsstruktur', 'Bevölkerungsbewegung', 'Wirtschaft', 'Arbeitsmarkt', 'Erwerbstätige', 'Arbeitslosigkeit', 'Grenzgänger', 'Tourismus', 'Volkswirtschaft', 'Zeitreihe']`
+- **Creator** `Arbeitsgruppe Statistik der Oberrheinkonferenz`
+- **Reference** `None`
+
+
+## Data dictionary
+
+| Field | Type | Description |
+| :-- | :-- | :-- |
+| `topic_de` | text | Themenbereich der Statistikplattform StatRhena, z. B. Bevölkerung oder Wirtschaft und Arbeit. Sprache: Deutsch. |
+| `topic_fr` | text | Themenbereich der Statistikplattform StatRhena, z. B. Bevölkerung oder Wirtschaft und Arbeit. Sprache: Französisch. |
+| `topic_en` | text | Themenbereich der Statistikplattform StatRhena, z. B. Bevölkerung oder Wirtschaft und Arbeit. Sprache: Englisch. |
+| `subtopic_de` | text | Thema innerhalb des Themenbereichs, z. B. Bevölkerungsstruktur. Sprache: Deutsch. |
+| `subtopic_fr` | text | Thema innerhalb des Themenbereichs, z. B. Bevölkerungsstruktur. Sprache: Französisch. |
+| `subtopic_en` | text | Thema innerhalb des Themenbereichs, z. B. Bevölkerungsstruktur. Sprache: Englisch. |
+| `title_de` | text | Unterthema, unter dem zusammengehörige Indikatoren gruppiert sind, z. B. Bevölkerung nach Geschlecht. Sprache: Deutsch. |
+| `title_fr` | text | Unterthema, unter dem zusammengehörige Indikatoren gruppiert sind, z. B. Bevölkerung nach Geschlecht. Sprache: Französisch. |
+| `title_en` | text | Unterthema, unter dem zusammengehörige Indikatoren gruppiert sind, z. B. Bevölkerung nach Geschlecht. Sprache: Englisch. |
+| `variable_de` | text | Technischer Kurzname (Code) des Indikators. Sprache: Deutsch. |
+| `variable_fr` | text | Technischer Kurzname (Code) des Indikators. Sprache: Französisch. |
+| `variable_en` | text | Technischer Kurzname (Code) des Indikators. Sprache: Englisch. |
+| `variable_description_de` | text | Bezeichnung des Indikators mit Erläuterung, z. B. Bevölkerung insgesamt (Einwohner/-innen). Sprache: Deutsch. |
+| `variable_description_fr` | text | Bezeichnung des Indikators mit Erläuterung, z. B. Bevölkerung insgesamt (Einwohner/-innen). Sprache: Französisch. |
+| `variable_description_en` | text | Bezeichnung des Indikators mit Erläuterung, z. B. Bevölkerung insgesamt (Einwohner/-innen). Sprache: Englisch. |
+| `measure_unit_de` | text | Masseinheit des Werts, z. B. Personen, Prozent oder Rate. Sprache: Deutsch. |
+| `measure_unit_fr` | text | Masseinheit des Werts, z. B. Personen, Prozent oder Rate. Sprache: Französisch. |
+| `measure_unit_en` | text | Masseinheit des Werts, z. B. Personen, Prozent oder Rate. Sprache: Englisch. |
+| `jahr_annee` | text | Berichtsjahr des Werts. |
+| `geo_de` | text | Räumliche Ebene, auf die sich der Wert bezieht: Oberrhein, Land, Region oder Kanton/Kreis/Département. Sprache: Deutsch. |
+| `geo_fr` | text | Räumliche Ebene, auf die sich der Wert bezieht: Oberrhein, Land, Region oder Kanton/Kreis/Département. Sprache: Französisch. |
+| `geo_en` | text | Räumliche Ebene, auf die sich der Wert bezieht: Oberrhein, Land, Region oder Kanton/Kreis/Département. Sprache: Englisch. |
+| `land_code` | text | Code des Landes. |
+| `land_de` | text | Name des Landes (Deutschland, Frankreich, Schweiz). Leer auf der Ebene Oberrhein. Sprache: Deutsch. |
+| `land_fr` | text | Name des Landes (Deutschland, Frankreich, Schweiz). Leer auf der Ebene Oberrhein. Sprache: Französisch. |
+| `land_en` | text | Name des Landes (Deutschland, Frankreich, Schweiz). Leer auf der Ebene Oberrhein. Sprache: Englisch. |
+| `region_code` | text | Code der Region. |
+| `region_de` | text | Name der Teilregion des Oberrheins (Baden, Elsass, Nordwestschweiz, Süd-/Südwestpfalz). Leer auf den Ebenen Oberrhein und Land. Sprache: Deutsch. |
+| `region_fr` | text | Name der Teilregion des Oberrheins (Baden, Elsass, Nordwestschweiz, Süd-/Südwestpfalz). Leer auf den Ebenen Oberrhein und Land. Sprache: Französisch. |
+| `region_en` | text | Name der Teilregion des Oberrheins (Baden, Elsass, Nordwestschweiz, Süd-/Südwestpfalz). Leer auf den Ebenen Oberrhein und Land. Sprache: Englisch. |
+| `kanton_code` | text | Amtlicher Code des Kantons, Kreises bzw. Départements. |
+| `kanton_kreis_departement_de` | text | Name des Kantons (CH), Stadt- bzw. Landkreises (DE) oder Départements (FR). Nur auf der Ebene Kanton/Kreis/Département befüllt. Sprache: Deutsch. |
+| `kanton_kreis_departement_fr` | text | Name des Kantons (CH), Stadt- bzw. Landkreises (DE) oder Départements (FR). Nur auf der Ebene Kanton/Kreis/Département befüllt. Sprache: Französisch. |
+| `kanton_kreis_departement_en` | text | Name des Kantons (CH), Stadt- bzw. Landkreises (DE) oder Départements (FR). Nur auf der Ebene Kanton/Kreis/Département befüllt. Sprache: Englisch. |
+| `values_integer` | text | Wert als ganze Zahl. Leer, wenn der Wert in values_decimal steht. |
+| `values_decimal` | text | Wert als Dezimalzahl, z. B. für Anteile und Raten. Leer, wenn der Wert in values_integer steht. |
+
+
+# Load packages
+
+```{r}
+
+library(tidyverse)
+```
+
+# Load data
+
+The dataset is read into a dataframe
+
+```{r}
+get_dataset <- function(url) {
+  # Create directory if it does not exist
+  data_path <- file.path(getwd(), '..', 'data')
+  if (!dir.exists(data_path)) {
+    dir.create(data_path, recursive = TRUE)
+  }
+  # Download the CSV file
+  csv_path <- file.path(data_path , '100553.csv')
+  download.file(url, csv_path, mode = "wb")
+
+  # Read the CSV file
+  data <- tryCatch(
+      read.csv(csv_path, sep = ";", stringsAsFactors = FALSE, encoding = "UTF-8"),
+      warning = function(w) NULL,
+      error = function(e) NULL
+  )
+  # if dataframe only has one column or less the data is not ";" separated
+  if (is.null(data) || ncol(data) <= 1) {
+      stop("The data wasn't imported properly. Very likely the correct separator couldn't be found.\nPlease check the dataset manually and adjust the code.")
+  }
+  return(data)
+}
+```
+
+```{r}
+
+df <- get_dataset('https://data.bs.ch/explore/dataset/100553/download?format=csv&timezone=Europe%2FZurich')
+
+```
+
+# Analyze data
+
+```{r}
+
+glimpse(df)
+str(df)
+
+head(df)
+tail(df)
+
+```
+
+```{r}
+# Remove columns that have no values
+df <- Filter(function(x) !all(is.na(x)), df)
+
+# Remove rows with missing values (if appropriate)
+df <- na.omit(df)
+```
+
+```{r}
+# display a small random sample transposed in order to see all variables
+t(sample_n(df, 5))
+```
+
+```{r}
+# the size of the data frame in memory
+size <- object.size(df)
+#  the size in bytes
+print(size)
+```
+
+```{r}
+# describe numerical features
+summary(df[, sapply(df, is.numeric)])
+```
+
+```{r}
+# describe non-numerical features
+summary(df[, sapply(df, Negate(is.numeric))])
+```
+
+```{r}
+# check missing values
+df %>%
+  mutate(row = row_number()) %>%
+  gather(key = "variable", value = "value", -row) %>%
+  ggplot(aes(x = variable, y = row)) +
+  geom_tile(aes(fill = is.na(value)), color = "black") +
+  scale_fill_manual(values = c("TRUE" = "grey", "FALSE" = "red")) +
+  labs(x = "", y = "", fill = "Missing") +
+  theme(axis.text.x = element_text(angle = 45, hjust = 1))
+```
+
+```{r}
+# plot a histogram for each numerical feature
+df %>%
+  select_if(is.numeric) %>%
+  gather() %>%
+  ggplot( aes(value)) +
+  geom_histogram(bins = 10, color = "white", fill = "red") +
+    facet_wrap(~key, scales = 'free_x')
+```
+
+# Continue your code here...
+
+```{r}
+
+```
+------------------------------------------------------------------------
+
+# Questions about the data?
+
+Open Data Basel-Stadt | opendata@bs.ch

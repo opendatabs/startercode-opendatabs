@@ -70,7 +70,7 @@ und Verkehrsmassnahmen enthalten. Der Datensatz ist eine wichtige
 Datengrundlage für die Planungsstellen in den Kantonen BS und BL.<o:p></o:p></p>`
 - **Contact_name** `Open Data Basel-Stadt`
 - **Issued** `2025-12-04`
-- **Modified** `2026-12-02T07:50:40+00:00`
+- **Modified** `2026-12-03T07:25:31+00:00`
 - **Rights** `NonCommercialAllowed-CommercialAllowed-ReferenceRequired`
 - **Temporal_coverage_start_date** `None`
 - **Temporal_coverage_end_date** `None`
@@ -102,6 +102,7 @@ def _(mo):
 | `beginn` | text | Beginn Uhrzeit |
 | `ende` | text | Ende Uhrzeit |
 | `info_text_html` | text | Informationstext als HTML |
+| `extrazug_text_html` | text | Falls es einen Extrazug gibt, wird die Information mit dem Text in dieser Spalte erfasst. |
 | `sperrung` | text | Ist eine Sperrung nötig? |
 | `zusatzpp` | boolean | Werden zusätzliche Parkplätze angeboten? |
 | `ticketintegration` | boolean | — |

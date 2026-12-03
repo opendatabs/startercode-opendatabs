@@ -1,0 +1,225 @@
+---
+title: "Open Government Data, provided by Statistisches Amt des Kantons Basel-Stadt - DCC Data Competence Center"
+date: "2026-12-03"
+output: html_document
+---
+
+## Dataset: StatRhena: Metadaten lang
+
+[Direct data shop link for dataset](https://data.bs.ch/explore/dataset/100555)
+
+Auto generated R starter code for data set 100555.
+
+## Metadata
+
+- **Dataset_identifier** `100555`
+- **Title** `StatRhena: Metadaten lang`
+- **Description** `<p>Ausführliche Metadaten zu allen Indikatoren der StatRhena-Daten. Zusätzlich zu den Angaben der kurzen Metadaten beschreibt der Datensatz für jedes Land – Schweiz, Deutschland und Frankreich – die zugrunde liegende amtliche Statistik: Originaltitel, Statistik, Quelle, Datenbank und Tabellencode, verfügbarer Zeitraum, Stichtag, Copyright sowie methodische Hinweise.</p><p>Die länderspezifischen Angaben stehen in der Sprache der jeweiligen Quelle.</p><p>Zugehörige Datensätze:</p><ul><li>StatRhena: Daten zum Oberrhein: <a href="https://data.bs.ch/explore/assets/100553/">https://data.bs.ch/explore/assets/100553/</a></li><li>StatRhena: Metadaten kurz: <a href="https://data.bs.ch/explore/assets/100554/">https://data.bs.ch/explore/assets/100554/</a></li></ul>`
+- **Contact_name** `Open Data Basel-Stadt`
+- **Issued** `2026-11-26`
+- **Modified** `2026-11-30T15:15:45+00:00`
+- **Rights** `NonCommercialAllowed-CommercialAllowed-ReferenceRequired`
+- **Temporal_coverage_start_date** `None`
+- **Temporal_coverage_end_date** `None`
+- **Themes** `['Statistische Grundlagen']`
+- **Keywords** `['StatRhena', 'Oberrhein', 'trinational', 'grenzüberschreitend', 'Deutschland', 'Frankreich', 'Schweiz', 'Baden', 'Elsass', 'Nordwestschweiz', 'Süd-/Südwestpfalz', 'Interreg Oberrhein', 'Metadaten', 'Indikatoren', 'Quellen', 'Methodik', 'amtliche Statistik', 'Destatis', 'Insee', 'BFS', 'Eurostat']`
+- **Creator** `Arbeitsgruppe Statistik der Oberrheinkonferenz`
+- **Reference** `None`
+
+
+## Data dictionary
+
+| Field | Type | Description |
+| :-- | :-- | :-- |
+| `topic_de` | text | Themenbereich der Statistikplattform StatRhena, z. B. Bevölkerung oder Wirtschaft und Arbeit. Sprache: Deutsch. |
+| `topic_fr` | text | Themenbereich der Statistikplattform StatRhena, z. B. Bevölkerung oder Wirtschaft und Arbeit. Sprache: Französisch. |
+| `topic_en` | text | Themenbereich der Statistikplattform StatRhena, z. B. Bevölkerung oder Wirtschaft und Arbeit. Sprache: Englisch. |
+| `subtopic_de` | text | Thema innerhalb des Themenbereichs, z. B. Bevölkerungsstruktur. Sprache: Deutsch. |
+| `subtopic_fr` | text | Thema innerhalb des Themenbereichs, z. B. Bevölkerungsstruktur. Sprache: Französisch. |
+| `subtopic_en` | text | Thema innerhalb des Themenbereichs, z. B. Bevölkerungsstruktur. Sprache: Englisch. |
+| `title_de` | text | Unterthema, unter dem zusammengehörige Indikatoren gruppiert sind, z. B. Bevölkerung nach Geschlecht. Sprache: Deutsch. |
+| `title_fr` | text | Unterthema, unter dem zusammengehörige Indikatoren gruppiert sind, z. B. Bevölkerung nach Geschlecht. Sprache: Französisch. |
+| `title_en` | text | Unterthema, unter dem zusammengehörige Indikatoren gruppiert sind, z. B. Bevölkerung nach Geschlecht. Sprache: Englisch. |
+| `variable_de` | text | Technischer Kurzname (Code) des Indikators. Sprache: Deutsch. |
+| `variable_fr` | text | Technischer Kurzname (Code) des Indikators. Sprache: Französisch. |
+| `variable_en` | text | Technischer Kurzname (Code) des Indikators. Sprache: Englisch. |
+| `variable_description_de` | text | Bezeichnung des Indikators mit Erläuterung, z. B. Bevölkerung insgesamt (Einwohner/-innen). Sprache: Deutsch. |
+| `variable_description_fr` | text | Bezeichnung des Indikators mit Erläuterung, z. B. Bevölkerung insgesamt (Einwohner/-innen). Sprache: Französisch. |
+| `variable_description_en` | text | Bezeichnung des Indikators mit Erläuterung, z. B. Bevölkerung insgesamt (Einwohner/-innen). Sprache: Englisch. |
+| `measure_unit_de` | text | Masseinheit des Werts, z. B. Personen, Prozent oder Rate. Sprache: Deutsch. |
+| `measure_unit_fr` | text | Masseinheit des Werts, z. B. Personen, Prozent oder Rate. Sprache: Französisch. |
+| `measure_unit_en` | text | Masseinheit des Werts, z. B. Personen, Prozent oder Rate. Sprache: Englisch. |
+| `timespan_min` | text | Erstes Jahr, für das Daten zum Indikator vorliegen. |
+| `timespan_max` | text | Letztes Jahr, für das Daten zum Indikator vorliegen. |
+| `source` | text | Quellen der Daten zum Indikator, mehrere durch Semikolon getrennt. |
+| `footnote_de` | text | Hinweise zum Indikator, z. B. zur Berechnung oder zum Stichtag. Sprache: Deutsch. |
+| `footnote_fr` | text | Hinweise zum Indikator, z. B. zur Berechnung oder zum Stichtag. Sprache: Französisch. |
+| `footnote_en` | text | Hinweise zum Indikator, z. B. zur Berechnung oder zum Stichtag. Sprache: Englisch. |
+| `title_ch1` | text | Titel der Originaltabelle in der Quelle. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `title_ch2` | text | Titel der Originaltabelle in der Quelle. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `title_de1` | text | Titel der Originaltabelle in der Quelle. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `title_de2` | text | Titel der Originaltabelle in der Quelle. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `title_fr1` | text | Titel der Originaltabelle in der Quelle. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `timespan_min_ch1` | text | Erstes Jahr, für das die Quelle Daten liefert. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `timespan_min_ch2` | text | Erstes Jahr, für das die Quelle Daten liefert. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `timespan_min_de1` | text | Erstes Jahr, für das die Quelle Daten liefert. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `timespan_min_de2` | text | Erstes Jahr, für das die Quelle Daten liefert. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `timespan_min_fr1` | text | Erstes Jahr, für das die Quelle Daten liefert. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `timespan_max_ch1` | text | Letztes Jahr, für das die Quelle Daten liefert. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `timespan_max_ch2` | text | Letztes Jahr, für das die Quelle Daten liefert. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `timespan_max_de1` | text | Letztes Jahr, für das die Quelle Daten liefert. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `timespan_max_de2` | text | Letztes Jahr, für das die Quelle Daten liefert. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `timespan_max_fr1` | text | Letztes Jahr, für das die Quelle Daten liefert. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `stichtag_ch1` | text | Stichtag der Erhebung, z. B. 31.12. oder 1.1. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `stichtag_ch2` | text | Stichtag der Erhebung, z. B. 31.12. oder 1.1. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `stichtag_de1` | text | Stichtag der Erhebung, z. B. 31.12. oder 1.1. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `stichtag_de2` | text | Stichtag der Erhebung, z. B. 31.12. oder 1.1. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `stichtag_fr1` | text | Stichtag der Erhebung, z. B. 31.12. oder 1.1. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `source_ch1` | text | Statistikamt bzw. Institution, die die Daten bereitstellt. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `source_ch2` | text | Statistikamt bzw. Institution, die die Daten bereitstellt. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `source_de1` | text | Statistikamt bzw. Institution, die die Daten bereitstellt. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `source_de2` | text | Statistikamt bzw. Institution, die die Daten bereitstellt. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `source_fr1` | text | Statistikamt bzw. Institution, die die Daten bereitstellt. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `statistic_ch1` | text | Name der amtlichen Statistik, aus der die Daten stammen. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `statistic_ch2` | text | Name der amtlichen Statistik, aus der die Daten stammen. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `statistic_de1` | text | Name der amtlichen Statistik, aus der die Daten stammen. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `statistic_de2` | text | Name der amtlichen Statistik, aus der die Daten stammen. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `statistic_fr1` | text | Name der amtlichen Statistik, aus der die Daten stammen. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `specific_information_ch1` | text | Methodische Erläuterungen und Hinweise der Quelle zum Indikator. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `specific_information_ch2` | text | Methodische Erläuterungen und Hinweise der Quelle zum Indikator. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `specific_information_de1` | text | Methodische Erläuterungen und Hinweise der Quelle zum Indikator. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `specific_information_de2` | text | Methodische Erläuterungen und Hinweise der Quelle zum Indikator. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `specific_information_fr1` | text | Methodische Erläuterungen und Hinweise der Quelle zum Indikator. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `database_ch1` | text | Datenbank, aus der die Daten bezogen wurden, z. B. BFS Cubes, regio oder Eurostat. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `database_ch2` | text | Datenbank, aus der die Daten bezogen wurden, z. B. BFS Cubes, regio oder Eurostat. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `database_de1` | text | Datenbank, aus der die Daten bezogen wurden, z. B. BFS Cubes, regio oder Eurostat. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `database_de2` | text | Datenbank, aus der die Daten bezogen wurden, z. B. BFS Cubes, regio oder Eurostat. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `database_fr1` | text | Datenbank, aus der die Daten bezogen wurden, z. B. BFS Cubes, regio oder Eurostat. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `code_ch1` | text | Code der Tabelle in der Quelldatenbank. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `code_ch2` | text | Code der Tabelle in der Quelldatenbank. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `code_de1` | text | Code der Tabelle in der Quelldatenbank. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `code_de2` | text | Code der Tabelle in der Quelldatenbank. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `code_fr1` | text | Code der Tabelle in der Quelldatenbank. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `copyright_ch1` | text | Urheberrechtshinweis der Quelle. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `copyright_ch2` | text | Urheberrechtshinweis der Quelle. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `copyright_de1` | text | Urheberrechtshinweis der Quelle. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `copyright_de2` | text | Urheberrechtshinweis der Quelle. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+| `copyright_fr1` | text | Urheberrechtshinweis der Quelle. Eine Spalte pro Land und Quelle: CH1/CH2 = Schweiz, DE1/DE2 = Deutschland, FR1 = Frankreich. |
+
+
+# Load packages
+
+```{r}
+
+library(tidyverse)
+```
+
+# Load data
+
+The dataset is read into a dataframe
+
+```{r}
+get_dataset <- function(url) {
+  # Create directory if it does not exist
+  data_path <- file.path(getwd(), '..', 'data')
+  if (!dir.exists(data_path)) {
+    dir.create(data_path, recursive = TRUE)
+  }
+  # Download the CSV file
+  csv_path <- file.path(data_path , '100555.csv')
+  download.file(url, csv_path, mode = "wb")
+
+  # Read the CSV file
+  data <- tryCatch(
+      read.csv(csv_path, sep = ";", stringsAsFactors = FALSE, encoding = "UTF-8"),
+      warning = function(w) NULL,
+      error = function(e) NULL
+  )
+  # if dataframe only has one column or less the data is not ";" separated
+  if (is.null(data) || ncol(data) <= 1) {
+      stop("The data wasn't imported properly. Very likely the correct separator couldn't be found.\nPlease check the dataset manually and adjust the code.")
+  }
+  return(data)
+}
+```
+
+```{r}
+
+df <- get_dataset('https://data.bs.ch/explore/dataset/100555/download?format=csv&timezone=Europe%2FZurich')
+
+```
+
+# Analyze data
+
+```{r}
+
+glimpse(df)
+str(df)
+
+head(df)
+tail(df)
+
+```
+
+```{r}
+# Remove columns that have no values
+df <- Filter(function(x) !all(is.na(x)), df)
+
+# Remove rows with missing values (if appropriate)
+df <- na.omit(df)
+```
+
+```{r}
+# display a small random sample transposed in order to see all variables
+t(sample_n(df, 5))
+```
+
+```{r}
+# the size of the data frame in memory
+size <- object.size(df)
+#  the size in bytes
+print(size)
+```
+
+```{r}
+# describe numerical features
+summary(df[, sapply(df, is.numeric)])
+```
+
+```{r}
+# describe non-numerical features
+summary(df[, sapply(df, Negate(is.numeric))])
+```
+
+```{r}
+# check missing values
+df %>%
+  mutate(row = row_number()) %>%
+  gather(key = "variable", value = "value", -row) %>%
+  ggplot(aes(x = variable, y = row)) +
+  geom_tile(aes(fill = is.na(value)), color = "black") +
+  scale_fill_manual(values = c("TRUE" = "grey", "FALSE" = "red")) +
+  labs(x = "", y = "", fill = "Missing") +
+  theme(axis.text.x = element_text(angle = 45, hjust = 1))
+```
+
+```{r}
+# plot a histogram for each numerical feature
+df %>%
+  select_if(is.numeric) %>%
+  gather() %>%
+  ggplot( aes(value)) +
+  geom_histogram(bins = 10, color = "white", fill = "red") +
+    facet_wrap(~key, scales = 'free_x')
+```
+
+# Continue your code here...
+
+```{r}
+
+```
+------------------------------------------------------------------------
+
+# Questions about the data?
+
+Open Data Basel-Stadt | opendata@bs.ch
