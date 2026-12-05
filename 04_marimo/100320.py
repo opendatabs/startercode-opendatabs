@@ -60,7 +60,7 @@ def _(mo):
 - **Description** `Wichtige Kennzahlen der baselstädtischen Spitäler. Dieser Datensatz fliesst in den Bericht des Bereiches Gesundheitsversorgung (GSV) des Gesundheitsdepartements, vor allem in Form eines Dashboards.`
 - **Contact_name** `Open Data Basel-Stadt`
 - **Issued** `2023-12-15`
-- **Modified** `2026-12-04T09:38:41+00:00`
+- **Modified** `2026-12-04T11:10:52+00:00`
 - **Rights** `NonCommercialAllowed-CommercialAllowed-ReferenceRequired`
 - **Temporal_coverage_start_date** `2018-12-31T23:00:00+00:00`
 - **Temporal_coverage_end_date** `2023-12-30T23:00:00+00:00`
@@ -157,12 +157,6 @@ def _(mo):
 | `reha_neubildungen` | int | Anzahl der onkologisch-internistischen Reha-Fälle |
 | `reha_uebrige` | int | Anzahl der Reha-Fälle aus anderen Gründen |
 | `geopunkt` | geo_point_2d | Standort des Spitals |
-| `geriatrie` | text | — |
-| `total_aufwand` | double | — |
-| `personalaufwand` | int | — |
-| `med_bedarf` | int | — |
-| `total_ertrag` | int | — |
-| `ertrag_leistung` | int | — |
 
 
     ///
