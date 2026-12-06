@@ -62,10 +62,10 @@ def _(mo):
 <p>Eine Übersicht der Datensätze zur geteilten Mikromobilität findet man unter folgendem Link: <a href="https://data.bs.ch/explore/?refine.tags=mikromobilitaet" target="_blank">https://data.bs.ch/explore/?refine.tags=mikromobilitaet</a> </p>`
 - **Contact_name** `Open Data Basel-Stadt`
 - **Issued** `2025-05-12`
-- **Modified** `2026-12-06T00:50:34+00:00`
+- **Modified** `2026-12-06T15:50:32+00:00`
 - **Rights** `NonCommercialAllowed-CommercialAllowed-ReferenceRequired`
-- **Temporal_coverage_start_date** `2026-12-04T23:00:00+00:00`
-- **Temporal_coverage_end_date** `2026-12-04T23:00:00+00:00`
+- **Temporal_coverage_start_date** `2026-12-05T23:00:00+00:00`
+- **Temporal_coverage_end_date** `2026-12-05T23:00:00+00:00`
 - **Themes** `['Mobilität und Verkehr', 'Raum und Umwelt']`
 - **Keywords** `['Trottinett', 'Scooter', 'Velo', 'Sharing', 'E-Mobility', 'Shared', 'Veloverleih', 'Verkehr', 'Mobility']`
 - **Creator** `Amt für Mobilität`
