@@ -70,7 +70,7 @@ und Verkehrsmassnahmen enthalten. Der Datensatz ist eine wichtige
 Datengrundlage für die Planungsstellen in den Kantonen BS und BL.<o:p></o:p></p>`
 - **Contact_name** `Open Data Basel-Stadt`
 - **Issued** `2025-12-04`
-- **Modified** `2026-12-03T15:01:49+00:00`
+- **Modified** `2026-12-07T12:55:24+00:00`
 - **Rights** `NonCommercialAllowed-CommercialAllowed-ReferenceRequired`
 - **Temporal_coverage_start_date** `None`
 - **Temporal_coverage_end_date** `None`
@@ -108,6 +108,7 @@ def _(mo):
 | `ticketintegration` | boolean | — |
 | `bemerkung` | text | — |
 | `ics_link` | text | URL für den Download der ICS-Datei mit dem Event |
+| `lastmodified` | datetime | kennzeichnet den Zeitpunkt, wann das letzte mal diese Zeile bearbeitet wurde oder (wieder) hinzugefügt wurde. |
 
 
     ///

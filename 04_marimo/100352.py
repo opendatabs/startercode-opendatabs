@@ -63,7 +63,7 @@ def _(mo):
 - **Modified** `2026-12-07T00:34:31+00:00`
 - **Rights** `NonCommercialAllowed-CommercialAllowed-ReferenceRequired`
 - **Temporal_coverage_start_date** `2019-01-02T23:00:00+00:00`
-- **Temporal_coverage_end_date** `2031-12-03T23:00:00+00:00`
+- **Temporal_coverage_end_date** `2031-12-06T23:00:00+00:00`
 - **Themes** `['Verwaltung', 'Gesetzgebung', 'Bau- und Wohnungswesen', 'Kultur, Medien, Informationsgesellschaft, Sport']`
 - **Keywords** `['Publikation', 'Veröffentlichung', 'Baupublikationen', 'Reglemente', 'Handänderung', 'Anordnung', 'Verfügung', 'Beschlüsse', 'Erlasse', 'Konkurse', 'Grundbuch', 'Bewilligungen', 'Nutzungsgesuche', 'Kantonale Bekanntmachungen', 'Gerichtliche Entscheide', 'Vorladungen', 'Handelsregister', 'Amtsblatt', 'Zahlungsbefehl']`
 - **Creator** `Staatskanzlei`
