@@ -70,10 +70,10 @@ und Verkehrsmassnahmen enthalten. Der Datensatz ist eine wichtige
 Datengrundlage für die Planungsstellen in den Kantonen BS und BL.<o:p></o:p></p>`
 - **Contact_name** `Open Data Basel-Stadt`
 - **Issued** `2025-12-04`
-- **Modified** `2026-12-07T20:55:27+00:00`
+- **Modified** `2026-12-08T18:55:23+00:00`
 - **Rights** `NonCommercialAllowed-CommercialAllowed-ReferenceRequired`
-- **Temporal_coverage_start_date** `None`
-- **Temporal_coverage_end_date** `None`
+- **Temporal_coverage_start_date** `2026-12-03T23:00:00+00:00`
+- **Temporal_coverage_end_date** `2026-12-07T23:00:00+00:00`
 - **Themes** `['Mobilität und Verkehr', 'Kultur, Medien, Informationsgesellschaft, Sport']`
 - **Keywords** `['St. Jakob', 'Gartenbad', 'Arena', 'Parken', 'St. Jakobshalle', 'St. Jakob-Park', 'St. Jakob-Arena', 'Sportanlage', 'Sperrung', 'Parkplätze', 'Verkehrsplanung']`
 - **Creator** `Kantonspolizei`
