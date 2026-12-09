@@ -17,7 +17,7 @@ Auto generated R starter code for data set 100021.
 - **Description** `Der Bevölkerung werden die verschiedenen Entsorgungsstellen für ihre Abfälle und Wertstoffe angezeigt. Sie erhalten zudem die Informationen, was, wann und wie sie diese entsorgen können.`
 - **Contact_name** `Open Data Basel-Stadt`
 - **Issued** `2026-08-10`
-- **Modified** `2026-12-08T00:00:00+00:00`
+- **Modified** `2026-12-09T00:00:00+00:00`
 - **Rights** `NonCommercialAllowed-CommercialAllowed-ReferenceRequired`
 - **Temporal_coverage_start_date** `None`
 - **Temporal_coverage_end_date** `None`
@@ -40,10 +40,10 @@ Auto generated R starter code for data set 100021.
 | `es_adresse` | text | Adresse der Wiederverwendungsstelle |
 | `es_postleitzahl` | text | Postleitzahl der Wiederverwendungsstelle |
 | `es_ortschaft` | text | Ortschaftsname der Wiederverwendungsstelle |
-| `mapbs_es_link` | text | Internetadresse der Wiederverwendungsstelle |
-| `es_zustaendigkeit` | text | Zuständigkeit der Wiederverwendungsstelle |
 | `es_telefon` | text | Telefonnummer für die Wiederverwendungsstelle |
 | `es_oeffnungszeit` | text | Öffnungszeiten der Wiederverwendungsstelle |
+| `mapbs_es_link` | text | Internetadresse der Wiederverwendungsstelle |
+| `es_zustaendigkeit` | text | Zuständigkeit der Wiederverwendungsstelle |
 | `map_links` | text | URL zur Navigation des Standorts in einer Karten-App |
 
 
