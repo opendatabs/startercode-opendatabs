@@ -63,7 +63,7 @@ def _(mo):
 - **Modified** `2026-12-11T11:01:34+00:00`
 - **Rights** `NonCommercialAllowed-CommercialWithPermission-ReferenceRequired`
 - **Temporal_coverage_start_date** `2019-12-31T23:00:00+00:00`
-- **Temporal_coverage_end_date** `2026-09-30T22:00:00+00:00`
+- **Temporal_coverage_end_date** `2026-10-31T23:00:00+00:00`
 - **Themes** `['Mobilität und Verkehr', 'Tourismus']`
 - **Keywords** `['Tram', 'Bus', 'Haltestelle', 'Einsteiger', 'Fahrgäste', 'Passagier']`
 - **Creator** `Basler Verkehrs-Betriebe`
