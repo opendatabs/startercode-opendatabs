@@ -1,6 +1,6 @@
 ---
 title: "Open Government Data, provided by Statistisches Amt des Kantons Basel-Stadt - DCC Data Competence Center"
-date: "2026-12-13"
+date: "2026-12-15"
 output: html_document
 ---
 
@@ -47,6 +47,10 @@ Auto generated R starter code for data set 100250.
 | `strassenabschnittslaenge` | double | Länge des Geometriesegments einer Strasse |
 | `zulassung_velo` | boolean | Angabe ob Velo zugelassen ist |
 | `eigentuemer` | text | Eigentümer der Strasse |
+| `einbahn_miv` | text | Weist aus ob und in welche Richtung Einbahn für eine Strasse gilt. |
+| `einbahn_miv_text` | text | Weist aus in Klartext ob und in welche Richtung Einbahn für eine Strasse gilt. |
+| `einbahn_velo` | text | Weist aus ob und in welche Richtung Einbahn für eine Strasse gilt. |
+| `einbahn_velo_text` | text | Weist aus in Klartext ob und in welche Richtung Einbahn für eine Strasse gilt. |
 
 
 # Load packages

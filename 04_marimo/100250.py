@@ -100,6 +100,10 @@ def _(mo):
 | `strassenabschnittslaenge` | double | Länge des Geometriesegments einer Strasse |
 | `zulassung_velo` | boolean | Angabe ob Velo zugelassen ist |
 | `eigentuemer` | text | Eigentümer der Strasse |
+| `einbahn_miv` | text | Weist aus ob und in welche Richtung Einbahn für eine Strasse gilt. |
+| `einbahn_miv_text` | text | Weist aus in Klartext ob und in welche Richtung Einbahn für eine Strasse gilt. |
+| `einbahn_velo` | text | Weist aus ob und in welche Richtung Einbahn für eine Strasse gilt. |
+| `einbahn_velo_text` | text | Weist aus in Klartext ob und in welche Richtung Einbahn für eine Strasse gilt. |
 
 
     ///
