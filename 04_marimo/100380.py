@@ -41,9 +41,7 @@ def _(mo):
         r"""
     ## Dataset
     # **Entwicklung und Zusammenarbeit: Unterstützte Projekte**
-    **Description**: <p>Basel engagiert sich für die Verbesserung der Lebensumstände der Ärmsten dieser Welt. Für Projekte der ausländischen Entwicklungszusammenarbeit stellt der Kanton jährlich 2 Mio. Franken bereit. Mit den finanziellen Beiträgen sollen die Entwicklungschancen der Bevölkerung in den ärmsten Ländern der Welt oder in speziell benachteiligten Regionen nachhaltig verbessert werden. Die Entwicklungszusammenarbeit des Kantons Basel-Stadt engagiert sich ausschliesslich im Rahmen von Projekten im Ausland, wobei thematische Schwerpunkte im Fokus stehen (medizinische Versorgung, Landwirtschaft, Bildung, Gewerbeförderung etc.).</p>
-<p>Die <a href="https://www.bs.ch/pd/marketing/eza#kommission" target="_blank">Kommission für Entwicklungszusammenarbeit</a> (<a href="https://www.bs.ch/pd/marketing/eza#kommission" target="_blank">https://www.bs.ch/pd/marketing/eza#kommission</a>) trifft sich zwei Mal jährlich zur Auswahl von Projekten. Bei der Beurteilung von Projektanträgen orientiert sich die Kommission an einem Kriterienkatalog (Qualität, Relevanz, Effektivität, Wirkung, Nachhaltigkeit, Transparenz der Finanzierung, ethische Aspekte). Es wird darauf geachtet, dass bei der Vergabe der Mittel ein gewisser Turnus angewendet wird und Hilfswerke, welche in der Region domiziliert sind, besonders berücksichtigt werden.</p>
-<p>Die Regierungsratsbeschlüsse zur Auswahl der zu unterstützenden Projekte werden jeweils veröffentlicht unter: <a href="https://www.bs.ch/apps/regierungsratsbeschluesse" target="_blank">https://www.bs.ch/apps/regierungsratsbeschluesse</a> (Stichwort: Entwicklungszusammenarbeit)</p><p>Änderungsprotokoll:<br>30.9.25: Anpassung Titel und Beschreibung: neu "Entwicklung und Zusammenarbeit" anstelle von "Entwicklungszusammenarbeit"</p>
+    **Description**: <p>Mit dem «Gesetz über die internationale Zusammenarbeit zwecks Armutsbekämpfung und Stärkung der nachhaltigen Entwicklung (GIZA)» verfügt der Kanton Basel-Stadt über eine gesetzliche Grundlage für sein langfristiges Engagement in der internationalen Zusammenarbeit. Die dafür vorgesehenen Mittel orientieren sich an den Steuereinnahmen des Kantons.</p><p>Mit seiner Strategie zur internationalen Zusammenarbeit konkretisiert der Kanton Basel-Stadt den gesetzlichen Auftrag und richtet sein Engagement konsequent auf Wirkung in Ländern mit niedrigem und mittlerem Einkommen aus. Ziel ist es, die Lebensbedingungen armutsbetroffener Menschen nachhaltig zu verbessern, lokale Kapazitäten und Institutionen zu stärken und durch Wissen, Innovation und Partnerschaften aus Basel gezielt Mehrwert zu schaffen.</p><p>Die Kommission für Internationale Zusammenarbeit wird vom Regierungsrat des Kantons Basel-Stadt gewählt. Sie berät den Regierungsrat sowie das Präsidialdepartement bei Förderentscheiden und in strategischen Fragen der internationalen Zusammenarbeit. Bei der Beurteilung der Anträge orientiert sich die Kommission am Förderzweck und an den Qualitätskriterien (Wirkungsorientierung, Effizienz, Nachhaltigkeit, Transparenz), die im GIZA verankert sind. </p>
 
     *You can find the dataset [under this link](https://data.bs.ch/explore/dataset/100380)*.
     """
@@ -59,12 +57,10 @@ def _(mo):
 
 - **Dataset_identifier** `100380`
 - **Title** `Entwicklung und Zusammenarbeit: Unterstützte Projekte`
-- **Description** `<p>Basel engagiert sich für die Verbesserung der Lebensumstände der Ärmsten dieser Welt. Für Projekte der ausländischen Entwicklungszusammenarbeit stellt der Kanton jährlich 2 Mio. Franken bereit. Mit den finanziellen Beiträgen sollen die Entwicklungschancen der Bevölkerung in den ärmsten Ländern der Welt oder in speziell benachteiligten Regionen nachhaltig verbessert werden. Die Entwicklungszusammenarbeit des Kantons Basel-Stadt engagiert sich ausschliesslich im Rahmen von Projekten im Ausland, wobei thematische Schwerpunkte im Fokus stehen (medizinische Versorgung, Landwirtschaft, Bildung, Gewerbeförderung etc.).</p>
-<p>Die <a href="https://www.bs.ch/pd/marketing/eza#kommission" target="_blank">Kommission für Entwicklungszusammenarbeit</a> (<a href="https://www.bs.ch/pd/marketing/eza#kommission" target="_blank">https://www.bs.ch/pd/marketing/eza#kommission</a>) trifft sich zwei Mal jährlich zur Auswahl von Projekten. Bei der Beurteilung von Projektanträgen orientiert sich die Kommission an einem Kriterienkatalog (Qualität, Relevanz, Effektivität, Wirkung, Nachhaltigkeit, Transparenz der Finanzierung, ethische Aspekte). Es wird darauf geachtet, dass bei der Vergabe der Mittel ein gewisser Turnus angewendet wird und Hilfswerke, welche in der Region domiziliert sind, besonders berücksichtigt werden.</p>
-<p>Die Regierungsratsbeschlüsse zur Auswahl der zu unterstützenden Projekte werden jeweils veröffentlicht unter: <a href="https://www.bs.ch/apps/regierungsratsbeschluesse" target="_blank">https://www.bs.ch/apps/regierungsratsbeschluesse</a> (Stichwort: Entwicklungszusammenarbeit)</p><p>Änderungsprotokoll:<br>30.9.25: Anpassung Titel und Beschreibung: neu "Entwicklung und Zusammenarbeit" anstelle von "Entwicklungszusammenarbeit"</p>`
+- **Description** `<p>Mit dem «Gesetz über die internationale Zusammenarbeit zwecks Armutsbekämpfung und Stärkung der nachhaltigen Entwicklung (GIZA)» verfügt der Kanton Basel-Stadt über eine gesetzliche Grundlage für sein langfristiges Engagement in der internationalen Zusammenarbeit. Die dafür vorgesehenen Mittel orientieren sich an den Steuereinnahmen des Kantons.</p><p>Mit seiner Strategie zur internationalen Zusammenarbeit konkretisiert der Kanton Basel-Stadt den gesetzlichen Auftrag und richtet sein Engagement konsequent auf Wirkung in Ländern mit niedrigem und mittlerem Einkommen aus. Ziel ist es, die Lebensbedingungen armutsbetroffener Menschen nachhaltig zu verbessern, lokale Kapazitäten und Institutionen zu stärken und durch Wissen, Innovation und Partnerschaften aus Basel gezielt Mehrwert zu schaffen.</p><p>Die Kommission für Internationale Zusammenarbeit wird vom Regierungsrat des Kantons Basel-Stadt gewählt. Sie berät den Regierungsrat sowie das Präsidialdepartement bei Förderentscheiden und in strategischen Fragen der internationalen Zusammenarbeit. Bei der Beurteilung der Anträge orientiert sich die Kommission am Förderzweck und an den Qualitätskriterien (Wirkungsorientierung, Effizienz, Nachhaltigkeit, Transparenz), die im GIZA verankert sind. </p>`
 - **Contact_name** `Open Data Basel-Stadt`
 - **Issued** `2024-08-09`
-- **Modified** `2026-03-16T11:16:10+00:00`
+- **Modified** `2026-12-15T12:43:24+00:00`
 - **Rights** `NonCommercialAllowed-CommercialAllowed-ReferenceRequired`
 - **Temporal_coverage_start_date** `2019-12-31T23:00:00+00:00`
 - **Temporal_coverage_end_date** `2025-12-30T23:00:00+00:00`
@@ -88,14 +84,16 @@ def _(mo):
 
 | Field | Type | Description |
 | :-- | :-- | :-- |
-| `jahr` | date | Das Jahr, in dem das Projekt finanziell unterstützt wird. |
-| `projekt_titel` | text | Der Name des geförderten Entwicklungsprojekts. |
+| `fordergefass` | text | Beschreibt in welchem Gefäss das Projekt gefördert wurde. Es wird unterschieden zwischen "Projektbeitrag", "Programmbeitrag" und "Kooperationen und Engagements" |
+| `jahr` | text | Jahre, in dem das Projekt finanziell unterstützt wird. |
+| `titel` | text | Name des Projekts |
 | `staat` | text | Das Land, in dem das Projekt durchgeführt wird. |
-| `organisation` | text | Die Hilfsorganisation oder Institution, die das Projekt durchführt und um finanzielle Unterstützung bittet. |
-| `betrag_entscheid` | text | Der finanzielle Beitrag, der von der Kommission für das Projekt genehmigt wurde. |
-| `projektbeschrieb` | text | Eine kurze Zusammenfassung der Ziele und Aktivitäten des Projekts. |
+| `partnerinstitution` | text | Institutionen, die sich am Projekt beteiligen. |
+| `betrag_entscheid_chf` | double | Entschiedener Betrag für das Projekt in Schweizer Franken |
+| `beschrieb` | text | Weiterführende Informationen zum Projekt |
 | `region` | text | Die spezifische Region innerhalb des Staates, in der das Projekt stattfindet. |
 | `sachgebiet` | text | Das Hauptthema oder der Schwerpunkt des Projekts (z.B. medizinische Versorgung, Bildung). |
+| `forderzeitraum` | text | Zeitraum, in dem das Projekt gefördert wird. Das heisst nicht automatisch, dass in allen Jahren in diesem Zeitraum gefördert wird. |
 
 
     ///
