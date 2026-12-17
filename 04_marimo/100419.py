@@ -70,7 +70,7 @@ und Verkehrsmassnahmen enthalten. Der Datensatz ist eine wichtige
 Datengrundlage für die Planungsstellen in den Kantonen BS und BL.<o:p></o:p></p>`
 - **Contact_name** `Open Data Basel-Stadt`
 - **Issued** `2025-12-04`
-- **Modified** `2026-12-17T13:55:30+00:00`
+- **Modified** `2026-12-17T22:55:28+00:00`
 - **Rights** `NonCommercialAllowed-CommercialAllowed-ReferenceRequired`
 - **Temporal_coverage_start_date** `2026-12-10T23:00:00+00:00`
 - **Temporal_coverage_end_date** `2026-12-16T23:00:00+00:00`
