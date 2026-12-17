@@ -63,7 +63,7 @@ def _(mo):
 - **Modified** `2026-12-16T07:03:16+00:00`
 - **Rights** `NonCommercialAllowed-CommercialAllowed-ReferenceRequired`
 - **Temporal_coverage_start_date** `2023-12-30T23:00:00+00:00`
-- **Temporal_coverage_end_date** `2026-12-11T23:00:00+00:00`
+- **Temporal_coverage_end_date** `2026-12-13T23:00:00+00:00`
 - **Themes** `['Mobilität und Verkehr']`
 - **Keywords** `['Auto', 'Motorrad', 'Bus', 'Lieferwagen', 'Lastwagen', 'Anhänger', 'Verkehr', 'Geschwindigkeit', 'km/h']`
 - **Creator** `Amt für Mobilität`

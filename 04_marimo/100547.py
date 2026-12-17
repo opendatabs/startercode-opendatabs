@@ -60,7 +60,7 @@ def _(mo):
 - **Description** `Der Mietpreisraster Basel-Stadt ist eine statistisch fundierte Grundlage zur Abschätzung der Orts- und Quartierüblichkeit von Wohnungsmieten. Um die Strukturveränderungen des Wohnungsmarktes zu berücksichtigen, wird der Mietpreisraster periodisch mit neuer Datenbasis berechnet.`
 - **Contact_name** `Open Data Basel-Stadt`
 - **Issued** `2026-07-15`
-- **Modified** `2026-12-14T13:33:41+00:00`
+- **Modified** `2026-12-17T08:46:01+00:00`
 - **Rights** `NonCommercialAllowed-CommercialAllowed-ReferenceRequired`
 - **Temporal_coverage_start_date** `None`
 - **Temporal_coverage_end_date** `None`
