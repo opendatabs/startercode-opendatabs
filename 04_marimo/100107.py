@@ -63,7 +63,7 @@ def _(mo):
 - **Modified** `2026-12-17T09:05:49+00:00`
 - **Rights** `NonCommercialAllowed-CommercialAllowed-ReferenceRequired`
 - **Temporal_coverage_start_date** `2014-12-31T23:00:00+00:00`
-- **Temporal_coverage_end_date** `2026-10-30T23:00:00+00:00`
+- **Temporal_coverage_end_date** `2026-11-29T23:00:00+00:00`
 - **Themes** `['Tourismus']`
 - **Keywords** `['Nationalität', 'Event', 'Übernachtungen', 'Hotels', 'Ausland']`
 - **Creator** `Statistisches Amt`

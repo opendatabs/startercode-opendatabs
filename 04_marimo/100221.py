@@ -63,7 +63,7 @@ def _(mo):
 - **Modified** `2026-12-17T02:03:22+00:00`
 - **Rights** `NonCommercialAllowed-CommercialAllowed-ReferenceRequired`
 - **Temporal_coverage_start_date** `2016-12-31T23:00:00+00:00`
-- **Temporal_coverage_end_date** `2024-12-30T23:00:00+00:00`
+- **Temporal_coverage_end_date** `2025-12-30T23:00:00+00:00`
 - **Themes** `['Kultur, Medien, Informationsgesellschaft, Sport']`
 - **Keywords** `['Sport', 'Förderung', 'Swisslos']`
 - **Creator** `Jugend, Familie und Sport`
