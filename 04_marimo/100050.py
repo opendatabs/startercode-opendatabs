@@ -63,7 +63,7 @@ def _(mo):
 - **Modified** `2026-12-18T10:16:00+00:00`
 - **Rights** `NonCommercialAllowed-CommercialAllowed-ReferenceRequired`
 - **Temporal_coverage_start_date** `1999-12-31T23:00:00+00:00`
-- **Temporal_coverage_end_date** `2026-12-16T23:00:00+00:00`
+- **Temporal_coverage_end_date** `2026-12-17T23:00:00+00:00`
 - **Themes** `['Raum und Umwelt', 'Gesundheit', 'Tourismus']`
 - **Keywords** `['Luft', 'Feinstaub', 'Stickstoffdioxid', 'Stickoxid', 'NO2', 'NOX', 'Motorräder', 'Echtzeit', 'Realtime']`
 - **Creator** `Amt für Umwelt und Energie`
