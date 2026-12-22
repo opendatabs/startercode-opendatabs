@@ -63,7 +63,7 @@ def _(mo):
 - **Modified** `2026-12-21T07:32:03+00:00`
 - **Rights** `NonCommercialAllowed-CommercialAllowed-ReferenceRequired`
 - **Temporal_coverage_start_date** `1990-12-31T23:00:00+00:00`
-- **Temporal_coverage_end_date** `2021-12-31T23:00:00+00:00`
+- **Temporal_coverage_end_date** `2022-12-31T23:00:00+00:00`
 - **Themes** `['Finanzen']`
 - **Keywords** `['Gemeinden', 'Zeitreihe', 'Steuern', 'Einkommen', 'Wohnviertel']`
 - **Creator** `Statistisches Amt`

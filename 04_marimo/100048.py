@@ -63,7 +63,7 @@ def _(mo):
 - **Modified** `2026-12-21T15:15:44+00:00`
 - **Rights** `NonCommercialAllowed-CommercialAllowed-ReferenceRequired`
 - **Temporal_coverage_start_date** `1999-12-31T23:00:00+00:00`
-- **Temporal_coverage_end_date** `2026-12-19T23:00:00+00:00`
+- **Temporal_coverage_end_date** `2026-12-20T23:00:00+00:00`
 - **Themes** `['Raum und Umwelt', 'Gesundheit', 'Tourismus']`
 - **Keywords** `['Luft', 'Ozon']`
 - **Creator** `Amt für Umwelt und Energie`

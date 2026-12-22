@@ -38,7 +38,7 @@ Auto generated R starter code for data set 100201.
 | `parzellenindex` | text | Anzahl der geometrischen Änderungen am Grundstück; Der Index drückt eine Änderung bei einem Grundstück aus und wird dabei sequentiell hochgezählt. Diese Änderung kann sowohl die Grundbuchsicht (juristisches Objekt) wie auch die Vermessungssicht (geografisches Objekt) betreffen. |
 | `egrid` | text | Identifikationsnummer des elektronischen Grundstückinformationssystems (eGRIS). Der eidgenössische Grundstücksidentifikator ist in der ganzen Schweiz einheitlich und dient dem Informationsaustausch zwischen dem Grundbuch, der amtlichen Vermessung und den anderen Nutzerinnen und Nutzern. |
 | `sektionsname` | text | Name einer Sektion |
-| `grundstuecksart` | text | Art des selbständigen und dauernden Rechts |
+| `grundstuecksart` | text | Die Grundstückart enthält die Kategorie der Liegenschaft oder des selbständigen und dauernden Rechts gemäss Geodatenmodell DM01AVBS06D. |
 | `flaechenmass` | int | Flächemass der Liegenschaft |
 | `gueltigkeit` | text | Rechtsstatus eines Grundstücks. |
 
