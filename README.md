@@ -22,7 +22,7 @@ For all data licenses please refer to each data set's link or the metadata API e
 
 🌻 Also many thanks to the Open Government Team of the City of Munich for providing the code to the generator: [https://github.com/it-at-m/startercode-generator-munich](https://github.com/it-at-m/startercode-generator-munich)
 
-<sub>Latest update: **2026-12-30 15:46:49**<sub>
+<sub>Latest update: **2026-12-31 00:49:52**<sub>
 
 ### Renku: [![launch - renku](https://renkulab.io/renku-badge.svg)](https://renkulab.io/p/dcc-bs/startercode-opendatabs)
 ### Jupyter Lab: [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/opendatabs/startercode-opendatabs/main?urlpath=lab)
