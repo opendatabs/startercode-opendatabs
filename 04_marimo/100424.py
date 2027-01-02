@@ -60,7 +60,7 @@ def _(mo):
 - **Description** `<p>Der Datensatz enthält Informationen zu der Anzahl an Ausnahmebewilligungen für verlängerte Öffnungszeiten im Kanton Basel-Stadt. Erfasst werden das Jahr, der Monat und die Anzahl der jeweils ausgestellten Bewilligungen. Diese Bewilligungen betreffen einerseits verlängerte oder ausserordentliche Ladenöffnungszeiten (z.B. Jubiläum, Neueröffnung, Event), und andererseits den Betrieb von offenen Verkaufsständen an besonderen Anlässen wie der Fasnacht, dem 1. August oder Nationalfeiertag. Zudem umfasst der Datensatz Bewilligungen für die Durchführung von Veranstaltungen an öffentlichen Ruhe- und Feiertagen.</p>`
 - **Contact_name** `Open Data Basel-Stadt`
 - **Issued** `2026-03-16`
-- **Modified** `2026-03-16T16:16:13+00:00`
+- **Modified** `2027-01-01T16:16:20+00:00`
 - **Rights** `NonCommercialAllowed-CommercialAllowed-ReferenceRequired`
 - **Temporal_coverage_start_date** `2005-12-31T23:00:00+00:00`
 - **Temporal_coverage_end_date** `2025-12-30T23:00:00+00:00`

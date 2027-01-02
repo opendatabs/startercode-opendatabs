@@ -1,6 +1,6 @@
 ---
 title: "Open Government Data, provided by Statistisches Amt des Kantons Basel-Stadt - DCC Data Competence Center"
-date: "2027-01-01"
+date: "2027-01-02"
 output: html_document
 ---
 
@@ -17,7 +17,7 @@ Auto generated R starter code for data set 100425.
 - **Description** `<p>Der Datensatz dokumentiert die Anzahl an Bewilligungen für vorübergehende Nacht-, Sonn- und/oder Feiertagsarbeit im Kanton Basel-Stadt. Nacht-, Sonn- und Feiertagsarbeit sind grundsätzlich verboten. Falls für einen Betrieb dennoch Nacht-, Sonn und/oder Feiertagsarbeit erforderlich ist, können diese bewilligt werden, sofern die gesetzlichen Voraussetzungen gegeben sind. Arbeitszeitbewilligungen werden entweder durch die Kantone oder durch das Staatssekretariat für Wirtschaft (SECO) ausgestellt. Die kantonalen Behörden erteilen Bewilligungen, wenn ein dringendes Bedürfnis besteht (Art. 27 ArGV 1). Das SECO genehmigt Bewilligungen, wenn Nacht- oder Sonntagsarbeit unentbehrlich ist (Art. 28 ArGV 1). Der Datensatz enthält ausschliesslich jene Bewilligungen, die das Arbeitsinspektorat des Amtes für Wirtschaft und Arbeit (AWA) Basel-Stadt für vorübergehende Arbeiten (bis zu sechs Monaten) erteilt hat. Der Datensatz zeigt in aggregierter Form, wie viele Bewilligungen pro Monat ausgestellt wurden.</p>`
 - **Contact_name** `Open Data Basel-Stadt`
 - **Issued** `2026-03-16`
-- **Modified** `2026-03-16T16:16:14+00:00`
+- **Modified** `2027-01-01T16:16:23+00:00`
 - **Rights** `NonCommercialAllowed-CommercialAllowed-ReferenceRequired`
 - **Temporal_coverage_start_date** `2005-12-31T23:00:00+00:00`
 - **Temporal_coverage_end_date** `2025-12-30T23:00:00+00:00`
